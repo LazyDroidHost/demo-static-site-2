@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-demo="2" data-version="@VERSION@">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo 2</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <p class="number">2</p>
+    <h1>This is demo 2.</h1>
+    <p>One of three small websites to test several websites on one phone with
+      <a href="https://github.com/LazyDroidHost/lazy-droid-hosting">LazyDroidHost</a>. Each has its own number and color.</p>
+    <dl>
+      <div><dt>Version</dt><dd>@VERSION@</dd></div>
+      <div><dt>Opened at</dt><dd id="address">needs JavaScript</dd></div>
+    </dl>
+    <p><a href="/about/">Second page</a> · <a href="/nothing-here">Page that doesn't exist</a></p>
+  </main>
+  <script>document.getElementById("address").textContent = location.host;</script>
+</body>
+</html>
