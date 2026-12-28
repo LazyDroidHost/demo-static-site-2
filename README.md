@@ -1,15 +1,15 @@
 # LazyDroidHost demo 2
 
-A tiny website with a big **2** in orange. Together with [demo 0](https://github.com/LazyDroidHost/lazy-droid-hosting-demo-0) and [demo 1](https://github.com/LazyDroidHost/lazy-droid-hosting-demo-1), it tests several websites on one phone with
+A tiny website with a big **2** in orange. Together with [demo 0](https://github.com/LazyDroidHost/demo-static-site-0) and [demo 1](https://github.com/LazyDroidHost/demo-static-site-1), it tests several websites on one phone with
 [LazyDroidHost](https://github.com/LazyDroidHost/lazy-droid-hosting). The number and the color show which website
 answered.
 
 For a real example with a build step, see the
-[main demo site](https://github.com/LazyDroidHost/lazy-droid-hosting-demo).
+[main demo site](https://github.com/LazyDroidHost/demo-static-generic).
 
 ## Try it
 
-In LazyDroidHost, tap **Add a website** and enter `LazyDroidHost/lazy-droid-hosting-demo-2` as the repository.
+In LazyDroidHost, tap **Add a website** and enter `LazyDroidHost/demo-static-site-2` as the repository.
 
 ## Release a new version
 
